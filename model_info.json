@@ -1,0 +1,467 @@
+{
+  "sklearn_version": "1.10.0",
+  "train_rows": 31647,
+  "test_rows": 13564,
+  "test_subscribers": 1587,
+  "base_rate": 0.117,
+  "test_auc": 0.797,
+  "logit_auc": 0.77,
+  "time_split_auc": 0.686,
+  "threshold": 0.08,
+  "cost_fp": 5,
+  "cost_fn": 75,
+  "thresholds": [
+    {
+      "threshold": 0.0,
+      "tp": 1587,
+      "fp": 11977,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "threshold": 0.02,
+      "tp": 1570,
+      "fp": 11313,
+      "fn": 17,
+      "tn": 664
+    },
+    {
+      "threshold": 0.04,
+      "tp": 1482,
+      "fp": 8943,
+      "fn": 105,
+      "tn": 3034
+    },
+    {
+      "threshold": 0.06,
+      "tp": 1387,
+      "fp": 6686,
+      "fn": 200,
+      "tn": 5291
+    },
+    {
+      "threshold": 0.08,
+      "tp": 1270,
+      "fp": 4794,
+      "fn": 317,
+      "tn": 7183
+    },
+    {
+      "threshold": 0.1,
+      "tp": 1145,
+      "fp": 3397,
+      "fn": 442,
+      "tn": 8580
+    },
+    {
+      "threshold": 0.12,
+      "tp": 1073,
+      "fp": 2423,
+      "fn": 514,
+      "tn": 9554
+    },
+    {
+      "threshold": 0.14,
+      "tp": 1000,
+      "fp": 1840,
+      "fn": 587,
+      "tn": 10137
+    },
+    {
+      "threshold": 0.16,
+      "tp": 945,
+      "fp": 1480,
+      "fn": 642,
+      "tn": 10497
+    },
+    {
+      "threshold": 0.18,
+      "tp": 907,
+      "fp": 1272,
+      "fn": 680,
+      "tn": 10705
+    },
+    {
+      "threshold": 0.2,
+      "tp": 872,
+      "fp": 1104,
+      "fn": 715,
+      "tn": 10873
+    },
+    {
+      "threshold": 0.22,
+      "tp": 844,
+      "fp": 990,
+      "fn": 743,
+      "tn": 10987
+    },
+    {
+      "threshold": 0.24,
+      "tp": 810,
+      "fp": 903,
+      "fn": 777,
+      "tn": 11074
+    },
+    {
+      "threshold": 0.26,
+      "tp": 769,
+      "fp": 818,
+      "fn": 818,
+      "tn": 11159
+    },
+    {
+      "threshold": 0.28,
+      "tp": 729,
+      "fp": 709,
+      "fn": 858,
+      "tn": 11268
+    },
+    {
+      "threshold": 0.3,
+      "tp": 686,
+      "fp": 628,
+      "fn": 901,
+      "tn": 11349
+    },
+    {
+      "threshold": 0.32,
+      "tp": 641,
+      "fp": 543,
+      "fn": 946,
+      "tn": 11434
+    },
+    {
+      "threshold": 0.34,
+      "tp": 584,
+      "fp": 469,
+      "fn": 1003,
+      "tn": 11508
+    },
+    {
+      "threshold": 0.36,
+      "tp": 529,
+      "fp": 387,
+      "fn": 1058,
+      "tn": 11590
+    },
+    {
+      "threshold": 0.38,
+      "tp": 480,
+      "fp": 326,
+      "fn": 1107,
+      "tn": 11651
+    },
+    {
+      "threshold": 0.4,
+      "tp": 436,
+      "fp": 250,
+      "fn": 1151,
+      "tn": 11727
+    },
+    {
+      "threshold": 0.42,
+      "tp": 382,
+      "fp": 205,
+      "fn": 1205,
+      "tn": 11772
+    },
+    {
+      "threshold": 0.44,
+      "tp": 353,
+      "fp": 158,
+      "fn": 1234,
+      "tn": 11819
+    },
+    {
+      "threshold": 0.46,
+      "tp": 320,
+      "fp": 137,
+      "fn": 1267,
+      "tn": 11840
+    },
+    {
+      "threshold": 0.48,
+      "tp": 297,
+      "fp": 120,
+      "fn": 1290,
+      "tn": 11857
+    },
+    {
+      "threshold": 0.5,
+      "tp": 282,
+      "fp": 110,
+      "fn": 1305,
+      "tn": 11867
+    },
+    {
+      "threshold": 0.52,
+      "tp": 270,
+      "fp": 97,
+      "fn": 1317,
+      "tn": 11880
+    },
+    {
+      "threshold": 0.54,
+      "tp": 259,
+      "fp": 89,
+      "fn": 1328,
+      "tn": 11888
+    },
+    {
+      "threshold": 0.56,
+      "tp": 249,
+      "fp": 80,
+      "fn": 1338,
+      "tn": 11897
+    },
+    {
+      "threshold": 0.58,
+      "tp": 234,
+      "fp": 75,
+      "fn": 1353,
+      "tn": 11902
+    },
+    {
+      "threshold": 0.6,
+      "tp": 216,
+      "fp": 68,
+      "fn": 1371,
+      "tn": 11909
+    },
+    {
+      "threshold": 0.62,
+      "tp": 191,
+      "fp": 58,
+      "fn": 1396,
+      "tn": 11919
+    },
+    {
+      "threshold": 0.64,
+      "tp": 153,
+      "fp": 46,
+      "fn": 1434,
+      "tn": 11931
+    },
+    {
+      "threshold": 0.66,
+      "tp": 125,
+      "fp": 37,
+      "fn": 1462,
+      "tn": 11940
+    },
+    {
+      "threshold": 0.68,
+      "tp": 96,
+      "fp": 30,
+      "fn": 1491,
+      "tn": 11947
+    },
+    {
+      "threshold": 0.7,
+      "tp": 64,
+      "fp": 17,
+      "fn": 1523,
+      "tn": 11960
+    },
+    {
+      "threshold": 0.72,
+      "tp": 41,
+      "fp": 6,
+      "fn": 1546,
+      "tn": 11971
+    },
+    {
+      "threshold": 0.74,
+      "tp": 22,
+      "fp": 2,
+      "fn": 1565,
+      "tn": 11975
+    },
+    {
+      "threshold": 0.76,
+      "tp": 10,
+      "fp": 1,
+      "fn": 1577,
+      "tn": 11976
+    },
+    {
+      "threshold": 0.78,
+      "tp": 4,
+      "fp": 0,
+      "fn": 1583,
+      "tn": 11977
+    },
+    {
+      "threshold": 0.8,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1586,
+      "tn": 11977
+    },
+    {
+      "threshold": 0.82,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1587,
+      "tn": 11977
+    },
+    {
+      "threshold": 0.84,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1587,
+      "tn": 11977
+    },
+    {
+      "threshold": 0.86,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1587,
+      "tn": 11977
+    },
+    {
+      "threshold": 0.88,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1587,
+      "tn": 11977
+    },
+    {
+      "threshold": 0.9,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1587,
+      "tn": 11977
+    },
+    {
+      "threshold": 0.92,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1587,
+      "tn": 11977
+    },
+    {
+      "threshold": 0.94,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1587,
+      "tn": 11977
+    },
+    {
+      "threshold": 0.96,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1587,
+      "tn": 11977
+    },
+    {
+      "threshold": 0.98,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1587,
+      "tn": 11977
+    },
+    {
+      "threshold": 1.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1587,
+      "tn": 11977
+    }
+  ],
+  "contact_auc": {
+    "cellular": 0.794,
+    "telephone": 0.837,
+    "unknown": 0.581
+  },
+  "categories": {
+    "job": [
+      "admin.",
+      "blue-collar",
+      "entrepreneur",
+      "housemaid",
+      "management",
+      "retired",
+      "self-employed",
+      "services",
+      "student",
+      "technician",
+      "unemployed",
+      "unknown"
+    ],
+    "marital": [
+      "divorced",
+      "married",
+      "single"
+    ],
+    "education": [
+      "primary",
+      "secondary",
+      "tertiary",
+      "unknown"
+    ],
+    "default": [
+      "no",
+      "yes"
+    ],
+    "housing": [
+      "no",
+      "yes"
+    ],
+    "loan": [
+      "no",
+      "yes"
+    ],
+    "contact": [
+      "cellular",
+      "telephone",
+      "unknown"
+    ],
+    "month": [
+      "apr",
+      "aug",
+      "dec",
+      "feb",
+      "jan",
+      "jul",
+      "jun",
+      "mar",
+      "may",
+      "nov",
+      "oct",
+      "sep"
+    ],
+    "poutcome": [
+      "failure",
+      "other",
+      "success",
+      "unknown"
+    ]
+  },
+  "ranges": {
+    "age": [
+      18,
+      95
+    ],
+    "balance": [
+      -8019,
+      102127
+    ],
+    "day": [
+      1,
+      31
+    ],
+    "campaign_prior": [
+      0,
+      62
+    ],
+    "pdays_clean": [
+      0,
+      871
+    ],
+    "previous": [
+      0,
+      275
+    ]
+  }
+}
