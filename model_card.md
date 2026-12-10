@@ -2,7 +2,7 @@
 
 | Field | What goes in it |
 |---|---|
-| **Decision and user** | A call center agent at a Portuguese bank, working through a list of clients during a term deposit campaign. Before each call they decide whether to call this client now or skip ahead. This happens many times a shift. |
+| **Decision and user** | A call center agent at a bank in Portugal going through their call list during a term deposit campaign. Before each call they have to decide if this client is worth calling right now or if they should skip to the next one. They are making that call over and over every shift. |
 | **Unit of prediction** | One row per client contact in the campaign, scored before the call is made. |
 | **Target** | 1 if the client subscribed to a term deposit as a result of this campaign (y = "yes"), 0 if not. It is the bank's recorded outcome. It does not cover clients who subscribed later through another channel. |
 | **Data** | UCI Bank Marketing, bank-full.csv. 45,211 calls, May 2008 to November 2010, real data, CC BY 4.0. |
