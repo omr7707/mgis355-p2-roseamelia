@@ -4,7 +4,7 @@ Predicts which bank clients are worth a call in a term deposit campaign, so the 
 
 **App** https://mgis355-p2-roseamelia-64rdjklaapahfgzvyqd6rn.streamlit.app
 
-**Video** (add link here)
+**Video** (added as file to mycourses)
 
 ## Files
 
